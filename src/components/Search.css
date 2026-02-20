@@ -46,3 +46,9 @@
 {
     margin-right: 60px;
 }
+.navigator
+{
+    margin: 30px;
+    display: flex;
+    justify-content: space-between;
+}
